@@ -1,5 +1,7 @@
 ## 2026-12-19
-* Bump james_on_rpi role for deprication fix
+* Bump james_on_rpi role for deprication fix and detect broken venv
+* Bump rpi_wifi_usb role to detect broken venv
+* Bump rpi_wordclock role to detect broken venv
 
 ## 2026-11-13
 * New role sendspin_player: installs sendspin-cli 0.4.0 so a Raspberry Pi becomes a Sendspin (Music Assistant) player next to MPD
